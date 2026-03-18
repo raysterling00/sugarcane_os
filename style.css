@@ -1,0 +1,100 @@
+:root {
+	/* color pallete */
+	--sys-first: #efffc8;
+	--sys-second: #86ba90;
+	--sys-third: #24a747;
+	--sys-fourth: #254441;
+	--sys-fifth: #381d2a;
+
+	/* local vars*/
+	--sys-height: 570px;
+	--sys-width: 280px;
+	--sys-radius: 48.25px;
+
+	/* appearance parameters */
+	--sys-blur: 3px;
+	--sys-shadow: 3px 2px 4px 0 #1113;
+
+	--sys-bg: url("./images/wall-01.jpg");
+
+	--delta-time: 1;
+}
+* {
+	box-sizing: border-box;
+	user-select: none;
+}
+html {
+	height: 100vh;
+	overflow: hidden;
+}
+body {
+	height: 100vh;
+	background: var(--sys-bg);
+	background-position: center center;
+	background-repeat: no-repeat;
+	background-size: cover;
+	color: whitesmoke;
+	display: block;
+	align-items: center;
+	justify-content: center;
+	overflow: hidden;
+	text-align: center;
+	margin: 0;
+	font-family: -apple-system, Verdana, Sans-Serif;
+}
+button {
+	border: none;
+}
+#t_bar {
+	position: absolute;
+	bottom: 0;
+	left: 0;
+	width: 100%;
+	height: 50px;
+	padding: 10px;
+	gap: 5px;
+	display: flex;
+	flex-direction: row;
+	background: #000b;
+	backdrop-filter: blur(var(--sys-blur));
+	align-items: center;
+	justify-content: center;
+	z-index: 1000;
+}
+.t_icon {
+	width: 45px;
+	height: 45px;
+}
+.window {
+	width: 100%;
+	height: 93%;
+	background: #fafafa;
+	top: 0;
+	left: 0;
+	position: absolute;
+}
+.d_bar {
+	width: 100%;
+	height: 35px;
+	position: absolute;
+	display: flex;
+	justify-content: flex-end;
+	top: 0;
+	left: 0;
+	background: #223;
+	align-items: center;
+}
+.db_text {
+	position: absolute;
+	left: 50%;
+	translate: -50%;
+	color: white;
+}
+.db_b {
+	width: 35px;
+	height: 35px;
+	background: #fff;
+}
+.db_c {
+	background: indianred;
+}
